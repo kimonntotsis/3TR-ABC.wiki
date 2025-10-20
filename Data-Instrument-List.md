@@ -1,0 +1,1 @@
+This page of the Wiki provides an overview of the different Data Instruments in the 3TR-ABC clinical dataset in which variables are grouped.
