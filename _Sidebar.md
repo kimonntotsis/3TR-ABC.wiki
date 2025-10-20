@@ -6,7 +6,7 @@ Contents
 <details open>
 <summary>Clinical Dataset Overview</summary>
 <ul>
-<li>[[3TR-ABC Summary Timepoints|3TR-ABC Summary Timepoints]]</li>
+<li>[[3TR‐ABC Study Timepoints|3TR‐ABC Study Timepoints]]</li>
 <li>[[Data Instrument List|Data Instrument List]]</li>
 </ul>
 </details> 
