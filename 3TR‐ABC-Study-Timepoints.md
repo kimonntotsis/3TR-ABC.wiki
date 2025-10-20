@@ -5,10 +5,10 @@ Within the clinical dataset, the variable for timepoint is `redcap_event_name` a
 | --- | --- |
 | visit_1_arm_1 | Visit 1 |
 | visit_2_arm_1 | Visit 2 |
-| visit_3_arm_1 | Visit 2 |
-| visit_4_arm_1 | Visit 2 |
-| visit_5_arm_1 | Visit 2 |
-| visit_6_arm_1 | Visit 2 |
+| visit_3_arm_1 | Visit 3 |
+| visit_4_arm_1 | Visit 4 |
+| visit_5_arm_1 | Visit 5 |
+| visit_6_arm_1 | Visit 6 |
 | exacerbation_1_arm_1 | Exacerbation Visit 1 (if available) |
 | exacerbation_2_arm_1 | Exacerbation Visit 2 (if available) |
 | exacerbation_3_arm_1 | Exacerbation Visit 3 (if available) |
