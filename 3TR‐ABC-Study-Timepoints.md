@@ -20,7 +20,7 @@ Within the clinical dataset, the variable for timepoint is `redcap_event_name` a
 
 It is important to note that not all timepoints are available for each study arm. Please see table below:
 | redcap_event_name | DUP_nOCS | MEP | TEZ | BEN | DUP_OCS | COM | COH |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | visit_1_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | visit_2_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ | ❌ | 
 | visit_3_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ | ❌ |
