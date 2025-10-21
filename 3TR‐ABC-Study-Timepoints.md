@@ -18,7 +18,7 @@ Within the clinical dataset, the variable for timepoint is `redcap_event_name` a
 | unscheduled_arm_1 | For data instruments which are not visit-specific |
 
 It is important to note that not all timepoints are available for each study arm. Please see table below:
-| redcap_event_name | Dupilumab (Non-OCS) | Mepolizumab | Tezepelumab | Benralizumab | Dupilumab (OCS) | Asthma Controls | Healthy Controls |
+| redcap_event_name | DUP_nOCS | MEP | TEZ | BEN | DUP_OCS | COM | COH |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | visit_1_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | visit_2_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ | ❌ | 
@@ -34,4 +34,4 @@ It is important to note that not all timepoints are available for each study arm
 | exacerbation_6_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ | ❌ |
 | unscheduled_arm_1 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
-<sup>**a**</sup> For the Dupilumab (Non-OCS) study arm, data will be available for Visit 5 and Visit 6 only at select European recruitment sites following the 3TR-ABC Master Protocol. UK recruitment sites are only completing up to Visit 4 in the Dupilumab (Non-OCS) study arm.
+<sup>**a**</sup> For the DUP_nOCS study arm, data will be available for Visit 5 and Visit 6 only at select European recruitment sites following the 3TR-ABC Master Protocol. UK recruitment sites are only completing up to Visit 4 in the DUP_nOCS study arm.
