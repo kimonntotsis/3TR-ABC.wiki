@@ -1,6 +1,6 @@
 This page of the Wiki provides an overview of which recruitment sites are participating in which 3TR-ABC assessments and for which study arms to provide an overview of data availability within the 3TR-ABC clinical dataset.
 
-<div style="max-height: 300px; overflow-y: scroll;"> 
+<div style="max-height: 10px; overflow-y: scroll;"> 
 
 | Data Instrument Group             | Data Instrument                           | p02aman | p04auleic | p04buleic | p04culeic | p08airccs | p09aamc | p10aumcg | p15auzgent | p16aregionh | p18augla | p22aciber | p27aimperial | p30aki | p41asplf<sup>**a**</sup> | p45aqub | p59asoton | p60alodz |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
