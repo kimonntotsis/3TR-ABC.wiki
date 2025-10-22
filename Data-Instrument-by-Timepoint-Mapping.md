@@ -1,7 +1,7 @@
 This page of the Wiki provides an overview of which data instruments from 3TR-ABC clinical dataset appear at which timepoints and for which study arms.
 
 | Data Instrument Group     | Data Instrument Name                       | Visit 1<sup>**a**</sup> | Visit 2 | Visit 3 | Visit 4 | Visit 5 | Visit 6 | Exacerbation Visits 1 - 6 | End of Treatment<sup>**i**</sup> | Unscheduled<sup>**a**</sup> |
-|---------------------------|--------------------------------------------|----------|---------|---------|---------|---------|---------|---------------------------|-------------------|--------------|
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Study Administration      | Participant Details<sup>**c**</sup>                       | ✔        |         |         |         |         |         |                           |                   |              |
 | Study Administration      | Informed Consent<sup>**c**</sup>                          | ✔<sup>**b**</sup>       |         |         |         |         |         |                           |                   |              |
 | Study Administration      | Inclusion and Exclusion Criteria<sup>**c**</sup>          | ✔        |         |         |         |         |         |                           |                   |              |
