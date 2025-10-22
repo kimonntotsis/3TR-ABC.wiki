@@ -72,7 +72,7 @@ This page of the Wiki provides an overview of which recruitment sites are partic
 | Sampling                          | Bronchoscopy Samples - Cryobiopsies       | ❌       | ❌         | ❌         | ❌         | ❌         | ❌       | ❌        | ❌          | ✔           | ❌        | ❌         | ❌            | ❌      | TBC       | ❌       | ❌         | ❌        |
 | Sampling                          | Bronchoscopy Samples - BAL                | ❌       | ✔        | ❌         | ❌         | ❌         | ✔       | ✔        | ❌          | ✔           | ❌        | ✔         | ❌            | ✔      | TBC       | ❌       | ❌         | ❌        |
 | Sampling                          | Core Samples Analyses                     | ✔       | ✔         | ✔         | ✔         | ✔         | ✔       | ✔        | ✔          | ✔           | ✔        | ✔         | ✔            | ✔      | ✔         | ✔       | ✔         | ✔        |
-
+</div>
 
 <sup>**a**</sup>: Awaiting feasibility assessment to confirm which study assessments are being completed.  
 <sup>**b**</sup>: Excluding PBMC blood samples.  
@@ -83,3 +83,4 @@ This page of the Wiki provides an overview of which recruitment sites are partic
 <sup>**g**</sup>: Collecting unprocessed frozen sputum samples only.  
 <sup>**h**</sup>: Thoracic CT Scan being performed in TEZ study arm only.  
 <sup>**i**</sup>: Bronchoscopy being performed in TEZ study arm only.
+
