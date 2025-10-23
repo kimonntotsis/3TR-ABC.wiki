@@ -9,14 +9,14 @@ Within the clinical dataset, the variable for timepoint is `redcap_event_name` a
 | visit_4_arm_1 | Visit 4 |
 | visit_5_arm_1 | Visit 5 |
 | visit_6_arm_1 | Visit 6 |
-| exacerbation_1_arm_1 | Exacerbation Visit 1 (if available) |
-| exacerbation_2_arm_1 | Exacerbation Visit 2 (if available) |
-| exacerbation_3_arm_1 | Exacerbation Visit 3 (if available) |
-| exacerbation_4_arm_1 | Exacerbation Visit 4 (if available) |
-| exacerbation_5_arm_1 | Exacerbation Visit 5 (if available) |
-| exacerbation_6_arm_1 | Exacerbation Visit 6 (if available) |
-| end_of_treatment_arm_1 | Used for retroactively migrating data from the ‘new’ baseline visit to the previous biologic arm for treatment switchers within the 3TR-ABC study and for final home monitoring data uploads for any participant withdrawals between research visits |
-| unscheduled_arm_1 | For data instruments which are not visit-specific |
+| exacerbation_1_arm_1 | Exacerbation 1; if optional visit performed |
+| exacerbation_2_arm_1 | Exacerbation 2; if optional visit performed |
+| exacerbation_3_arm_1 | Exacerbation 3; if optional visit performed |
+| exacerbation_4_arm_1 | Exacerbation 4; if optional visit performed |
+| exacerbation_5_arm_1 | Exacerbation 5; if optional visit performed |
+| exacerbation_6_arm_1 | Exacerbation 6; if optional visit performed |
+| end_of_treatment_arm_1 | End of Treatment; used for retroactively migrating data from the ‘new’ baseline visit to the previous biologic arm for treatment switchers within the 3TR-ABC study and for final home monitoring data uploads for any participant withdrawals between research visits |
+| unscheduled_arm_1 | Unscheduled; for data instruments which are not visit-specific |
 
 It is important to note that not all timepoints are available for each study arm. Please see table below:
 | redcap_event_name | DUP_nOCS | MEP | TEZ | BEN | DUP_OCS | COM | COH |
