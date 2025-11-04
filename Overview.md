@@ -18,11 +18,17 @@ The following field types are used within the 3TR-ABC REDCap platform:
 * text - These are free-text variables typically used for brief string variables e.g. `study_id` (3TR-ABC participant ID), dates e.g. `visit_date_start` (Visit start date) or continuous numerical data e.g. `height` (Participant height)
 * yesno - These are binary variables where values represent Yes and No e.g. `prev_biologic_yn` (Has the participant previously been on biological treatment for their asthma?).  
 
-
-
 ### Choices, Calculations or Slider Labels
+* For checkbox, dropdown, radio, and yesno variables:
+* For calc variables:
+* For slider variables:
+
 ### Text Validation Min
+For text variables containing dates or numerical data, this will be the lowest permitted value.  
+
 ### Text Validation Max
+For text variables containing dates or numerical data, this will be the highest permitted value.  
+
 ### DUP_nOCS to COH
 These columns indicate if the variable is available within the database for each individual study arm.  
 ✔ Variable available in the study arm database.  
