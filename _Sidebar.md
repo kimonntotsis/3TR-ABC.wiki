@@ -19,6 +19,7 @@ Contents
 <summary>Data Instruments</summary>
 <ul>
 <li>[[Overview|Overview]]</li>
+<li>[[Data Particulars|Data Particulars]]</li>
 </ul>  
 
 <details open>
