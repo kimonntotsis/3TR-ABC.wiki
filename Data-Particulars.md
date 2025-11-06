@@ -31,5 +31,8 @@ Variables included in data export:
 * `breath_occupation___3`  
 ...
 * `breath_occupation___12`
+
 ## Missing values
+To minimise missing data entered onto the 3TR-ABC REDCap platform, data entry users can indicate variables are missing using a 'Missing Data Code' rather than leave the variable blank. Within the data exports Missing Data Codes will appear in variables as `UNK` (in raw data format) or `Unknown` (in label data format).
+
 ## Legacy fields
