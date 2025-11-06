@@ -11,6 +11,25 @@ For repeatable REDCap data instruments specifically e.g. Medication Log there ar
 To see which REDCap data instruments are designed as repeatable data instruments please see <a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Data-Instrument-by-Timepoint-Mapping">Data Instruments by Timepoint Mapping</a> for further information.
 
 ## Checkbox fields
+While checkbox fields appear as a single variable as presented in the REDCap data instrument pages, in data exports these will appear as binary variables for each level of the respective checkbox variable in the format of `variable_name___variable_level` where `variable_name___variable_level`==0 indicates the level of the checkbox variable has not been selected and `variable_name___variable_level`==1 indicates the level of the checkbox variable has been selected.
+| Data Instrument | Variable / Field Name |
+|---|---|
+<a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Biological-Therapy-Follow-Up">Biological Therapy Follow Up</a> | bio_change_type_f
+<a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Demographics-and-Participant-Information">Demographics and Participant Information</a> | current_pet_type
+<a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Mannitol-Challenge-%26-Reversibility-Test">Mannitol Challenge & Reversibility Test</a> | mannitol_fail_pause
+<a href="https://github.com/kimonntotsis/3TR-ABC/wiki/SNOT-22">SNOT-22</a> | snot_imp
+<a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Breathomics">Breathomics</a> | breath_occupation
 
+See example below for `breath_occupation` variable in the <a href="https://github.com/kimonntotsis/3TR-ABC/wiki/Breathomics">Breathomics</a> data instrument.
+| Variable / Field Name     | Field Label  | Field Type | Choices, Calculations, OR Slider Labels |
+|---|---|---|---|
+| breath_occupation         | Is the participant currently working in any of the following occupational roles / industries? | checkbox   | 1, Mechanic ; 2, Hairdresser ; 3, Laboratory technician ; 4, Nail salon ; 5, Painter / decorator ; 6, Baker ; 7, Home / industrial cleaner ; 8, Construction worker ; 9, Road worker ; 10, Exterminator / pest control ; 11, Petrol station worker ; 12, None of the above |
+
+Variables included in data export:
+* `breath_occupation___1`
+* `breath_occupation___2`
+* `breath_occupation___3`  
+...
+* `breath_occupation___12`
 ## Missing values
 ## Legacy fields
