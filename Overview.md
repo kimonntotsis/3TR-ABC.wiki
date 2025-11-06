@@ -1,6 +1,6 @@
-This page provides on overview of the REDCap data instrument pages within the Wiki and some particular considerations to be aware of when handling the 3TR-ABC clinical dataset.  
+This page provides on overview of the REDCap data instrument pages within the Wiki.  
 
-## Data Instruments - Summary of Columns
+## Summary of Columns
 Within each Data Instrument Wiki page the following columns will appear:
 ### Variable / Field Name
 This is the raw format used for each variable within the 3TR-ABC clinical dataset and will be the column headings in any data exports from the 3TR-ABC REDCap platform.  
@@ -19,9 +19,9 @@ The following field types are used within the 3TR-ABC REDCap platform:
 * yesno - These are binary variables where values represent Yes and No e.g. `prev_biologic_yn` (Has the participant previously been on biological treatment for their asthma?).  
 
 ### Choices, Calculations or Slider Labels
-* For checkbox, dropdown, radio, and yesno variables:
-* For calc variables:
-* For slider variables:
+* For checkbox, dropdown, radio, and yesno variables: This will provide the raw and label values for each variable level.
+* For calc variables: This will provide the calculation used to generate values for the variable
+* For slider variables: This will provide the minimum, intermediate and maximum raw values and associated labels for the variable.
 
 ### Text Validation Min
 For text variables containing dates or numerical data, this will be the lowest permitted value.  
@@ -35,7 +35,3 @@ These columns indicate if the variable is available within the database for each
 ❌ Variable unavailable in the study arm database.
 ### Study Arm Total
 This column provides the total number of study arms which have the variable available in their respective databases (maximum value of 7).
-## REDCap variables
-## Checkbox fields
-## Missing values
-## Legacy fields
